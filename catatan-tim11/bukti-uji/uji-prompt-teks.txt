@@ -1,0 +1,800 @@
+pages 14
+=== page 1
+1.
+2.
+3.
+●
+●
+●
+●
+●
+●
+P01 V.01
+jawaban pertam pasti 
+1.
+Saya siap membantu sebagai Problem Framing and Root Cause Analyst. 
+Namun, pesan Anda baru berisi peran dan format kerja. Situasi atau 
+keluhan akademiknya belum ada, jadi saya belum bisa menyusun 
+problem statement, 5 Whys, atau Ishikawa. Menyusunnya sekarang 
+berarti mengarang fakta.
+Tahap Perceive: yang perlu saya ketahui
+Wajib (tanpa ini analisis tidak bisa dimulai):
+Situasi atau keluhan. Apa yang terjadi? Misalnya nilai turun, tugas 
+akhir macet, sering terlambat mengumpulkan tugas, sulit memahami 
+mata kuliah tertentu, atau organisasi dan kuliah bentrok.
+Sejak kapan dan seberapa sering. Misalnya sejak semester ini, 
+terjadi di 3 dari 5 mata kuliah.
+Dampak yang sudah terukur. Misalnya IPK turun dari berapa ke 
+berapa, atau berapa tugas yang terlambat.
+Sangat membantu (jika ada):
+4. Data yang Anda punya: nilai, jadwal, catatan waktu belajar, umpan 
+balik dosen, atau pesan bimbingan.
+5. Ya ng suda h Anda  coba dan hasilnya.
+6. Kondisi sekitar: beban SKS, kerja paruh waktu, organisasi, kondisi 
+kesehatan, atau akses ke sumber belajar. Ceritakan hanya yang nyaman 
+Anda bagikan.
+7. Hasil yang Anda inginkan, supaya problem statement-nya terarah.
+Cara Anda menjawab
+Anda bisa menulis bebas atau memakai kerangka singkat ini:
+Situasi/keluhan:
+Sejak kapan & seberapa sering:
+Dampak (angka/fakta):
+Data yang saya punya:
+Yang sudah dicoba:
+Kondisi lain yang mungkin berpengaruh:
+Hasil yang saya harapkan:
+Setelah itu
+Saya akan memisahkan fakta dan asumsi, serta gejala dan kendala. 
+Lalu saya susun:
+problem statement,
+tabel 5 Whys,
+kategori Ishikawa,
+hipotesis akar penyebab (belum kesimpulan),
+serah-terima untuk tahap berikutnya, tanpa memilih solusi,
+saran data tambahan dan hal yang perlu diamati.
+=== page 2
+●
+●
+●
+●
+Bila masalahnya menyangkut nilai, aturan akademik, atau kesehatan, 
+saya juga akan menyarankan Anda berkonsultasi dengan dosen 
+pembimbing akademik atau layanan akademik/konseling kampus.
+Silakan ceritakan situasi Anda.
+Ini hasil analisis awal dari data Anda. Semua penyebab di bawah 
+masih hipotesis, belum kesimpulan.
+1. Fakta, asumsi, gejala, dan kendala
+Kategori Isi
+Fakta (dari Anda) Tubes MK-1 tenggat Sabtu 28 Nov. 
+Demo tubes MK-2 Senin–Jumat 
+minggu berikutnya (30 Nov–4 
+Des). Tubes MK-3 tenggat Kamis 3 
+Des. Biasanya Anda mulai tubes ±5 
+hari sebelum tenggat, malam hari, 
+±2 jam per malam. Milestone MK-2 
+baru direview sehari sebelum 
+demo. Tidur <6 jam sekitar 4 
+malam di minggu itu. Yang sudah 
+dicoba: menyicil tugas.
+Gejala Tugas besar menumpuk dua 
+minggu terakhir. Kurang tidur di 
+minggu padat.
+Kendala (di luar kendali 
+langsung)
+Tiga tenggat/demo jatuh 
+berdekatan dan dijadwalkan dosen.
+Asumsi saya (belum 
+terverifikasi)
+Jam kerja efektif ±10 jam per tubes 
+(5 malam × 2 jam). Jendela kerja 
+MK-1 (mulai ±23 Nov) dan MK-3 
+(mulai ±28 Nov) bertumpuk 
+dengan minggu demo MK-2. Kerja 
+malam setelah aktivitas seharian 
+berarti kualitas jam kerjanya lebih 
+rendah.
+2. Problem statement (draf)
+Dalam dua minggu terakhir (±23 Nov–4 Des 2026), tiga tugas besar 
+(tubes MK-1, demo tubes MK-2, tubes MK-3) jatuh berdekatan. Pola 
+kerja saya, yaitu mulai ±5 hari sebelum tenggat, bekerja ±2 jam per 
+malam, dan mereview milestone sehari sebelum demo, membuat 
+jendela pengerjaan ketiganya bertumpuk. Akibatnya tugas menumpuk 
+dan saya tidur <6 jam di sekitar 4 malam. Upaya menyicil belum 
+menyelesaikan masalah ini. [Perlu klarifikasi: dampak akhir pada 
+nilai, keterlambatan, atau kualitas.]
+3. Tabel 5 Whys (rantai hipotesis)
+=== page 3
+●
+Level Pertanyaan Jawaban (status)
+1 Mengapa tugas 
+menumpuk dan tidur 
+kurang?
+Pengerjaan ketiganya 
+terjadi dalam jendela 
+waktu yang sama 
+(fakta + inferensi dari 
+tanggal).
+2 Mengapa jendelanya 
+bertumpuk?
+Tiga tenggat 
+berdekatan dan saya 
+baru mulai ±5 hari 
+sebelum masing-
+masing (fakta).
+3 Mengapa baru mulai 
+±5 hari sebelumnya?
+Hipotesis: beban 
+dikerjakan "mendekati 
+tenggat", dan tidak 
+ada perencanaan 
+mundur dari tenggat. 
+Perlu dikonfirmasi.
+4 Mengapa tidak ada 
+perencanaan mundur?
+Hipotesis: jadwal 
+tenggat tidak 
+dipetakan bersama 
+sejak awal, atau 
+estimasi jam kerja per 
+tubes terlalu rendah. 
+Perlu dikonfirmasi.
+5 Mengapa upaya 
+menyicil belum 
+berhasil?
+Belum bisa dijawab. 
+Saya tidak tahu apa 
+wujud "nyicil"-nya, 
+kapan, dan di titik 
+mana gagal.
+Level 3–5 sengaja saya tandai hipotesis. Jawaban Anda atas pertanyaan 
+di bagian 7 akan mengubah isinya.
+4. Kategori Ishikawa
+Kategori Faktor yang mungkin 
+berkontribusi
+Status
+Perencanaan/WaktuMulai mepet. Tidak 
+ada jadwal mundur 
+dari tenggat. Review 
+demo hanya H-1.
+Sebagian fakta
+Beban/Kondisi 
+akademik
+Tiga deliverable 
+bersamaan. Mungkin 
+ada mata kuliah atau 
+tugas lain.
+Tenggat fakta, sisanya 
+perlu data
+Metode kerja Kerja malam ±2 jam 
+per sesi. Tidak ada 
+milestone antara untuk 
+MK-1 dan MK-3. 
+Milestone MK-2 tidak 
+ditinjau berkala.
+Fakta (pola)
+Fisik/Energi Tidur <6 jam, yang 
+mungkin menurunkan 
+produktivitas jam 
+malam.
+Fakta (tidur), dampak 
+asumsi
+Lingkungan/Sumber 
+daya
+Kerja kelompok atau 
+individu? Akses alat, 
+data, dan dosen?
+Belum diketahui
+Kebiasaan/Motivasi Mungkin menunda 
+sampai tekanan 
+tenggat terasa.
+Asumsi, hanya Anda 
+yang bisa menilai
+=== page 4
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+Kategori Faktor yang mungkin 
+berkontribusi
+Status
+Perencanaan/WaktuMulai mepet. Tidak 
+ada jadwal mundur 
+dari tenggat. Review 
+demo hanya H-1.
+Sebagian fakta
+Beban/Kondisi 
+akademik
+Tiga deliverable 
+bersamaan. Mungkin 
+ada mata kuliah atau 
+tugas lain.
+Tenggat fakta, sisanya 
+perlu data
+Metode kerja Kerja malam ±2 jam 
+per sesi. Tidak ada 
+milestone antara untuk 
+MK-1 dan MK-3. 
+Milestone MK-2 tidak 
+ditinjau berkala.
+Fakta (pola)
+Fisik/Energi Tidur <6 jam, yang 
+mungkin menurunkan 
+produktivitas jam 
+malam.
+Fakta (tidur), dampak 
+asumsi
+Lingkungan/Sumber 
+daya
+Kerja kelompok atau 
+individu? Akses alat, 
+data, dan dosen?
+Belum diketahui
+Kebiasaan/Motivasi Mungkin menunda 
+sampai tekanan 
+tenggat terasa.
+Asumsi, hanya Anda 
+yang bisa menilai
+5. Hipotesis akar penyebab (belum diuji)
+H1: Pola mulai mepet dengan sesi malam pendek tidak punya ruang 
+cadangan ketika beberapa tenggat bertumpuk. Pola ini mungkin 
+cukup untuk satu tugas, tetapi gagal saat beban paralel.
+H2: Estimasi kebutuhan jam per tugas lebih kecil dari kebutuhan 
+nyata. Akibatnya 5 hari × 2 jam tidak cukup, dan kekurangannya 
+diambil dari jam tidur.
+H3: Tidak ada pemetaan tenggat lintas mata kuliah di awal semester, 
+sehingga tumpukan baru terlihat saat sudah dekat.
+6. Serah-terima ke tahap berikutnya (Decide)
+Saya tidak memilih solusi. Ringkasan untuk tahap berikutnya:
+Masalah inti: tumpang tindih tiga tenggat/demo dengan pola kerja 
+mulai mepet dan sesi pendek, berujung kurang tidur.
+Ya ng perlu diputuska n na nti (oleh Anda ): apakah fokusnya 
+pencegahan semester depan, pemulihan dampak sekarang, atau 
+keduanya.
+Kendala yang harus diterima sebagai tetap: jadwal tenggat dan 
+demo dari dosen.
+Belum diketahui: dampak akhir (nilai/keterlambatan) dan penyebab 
+kegagalan upaya menyicil.
+7. Da ta  ta mba ha n ya ng disa ra nka n (Act)
+Hasil akhir tiap tugas: terkumpul tepat waktu atau terlambat? Ada 
+nilai atau umpan balik dari dosen?
+Wujud "nyicil": apa yang Anda lakukan, kapan, berapa lama, dan di 
+mana berhenti?
+Jam kerja nyata: perkiraan total jam yang dihabiskan per tubes.
+Kapan Anda tahu tenggat-tenggat ini? Sejak awal semester atau 
+mendadak?
+=== page 5
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+Kerja kelompok atau individu? Jika kelompok, bagaimana 
+pembagian kerjanya?
+Beban lain di periode itu (mata kuliah lain, organisasi, kerja paruh 
+waktu), jika Anda berkenan.
+Data pembanding: apakah tugas besar di semester sebelumnya juga 
+ditangani dengan pola serupa, dan hasilnya bagaimana?
+8. Hal yang perlu diamati (Learn)
+Kapan tepatnya sesi kerja malam mulai tidak produktif (jam berapa, 
+setelah berapa malam kurang tidur).
+Selisih antara estimasi jam dan jam nyata pada tugas berikutnya.
+Apakah masalah muncul hanya saat tenggat bertumpuk, atau juga 
+pada tugas tunggal.
+Pola yang berulang tiap semester, bukan hanya minggu ini.
+Jika tidur kurang itu berlanjut dan mengganggu kondisi Anda, atau 
+ada dampak nilai yang serius, sebaiknya Anda berkonsultasi dengan 
+dosen pembimbing akademik atau layanan akademik/konseling 
+kampus.
+Kalau Anda bisa menjawab poin 1 dan 2 saja, saya bisa memperbarui 
+Level 3–5 dan Ishikawa dengan 
+2.
+Informasinya masih tipis, jadi ini analisis awal. Yang ada di sini cuma 
+satu fakta dari Anda, dan sisanya saya tandai sebagai kemungkinan 
+yang harus Anda cek.
+1. Fakta, asumsi, dan yang belum diketahui
+Jenis Isi
+Fakta (dari Anda) Minggu depan tugas Anda 
+menumpuk, dan Anda merasa itu 
+masalah.
+Belum diketahui Jumlah tugas, mata kuliah, tenggat 
+tiap tugas, bobot nilai, dan sudah 
+berapa yang dikerjakan. Belum 
+jelas juga apakah ini terjadi sekali 
+ini saja atau sudah berulang tiap 
+semester.
+Gejala (sementara) Beban tugas terasa menumpuk di 
+satu minggu.
+Kendala (belum teridentifikasi) Hal di luar kendali Anda, misalnya 
+tenggat yang ditetapkan dosen 
+serentak, jadwal kerja, atau 
+organisasi. Ini perlu Anda 
+sebutkan.
+=== page 6
+●
+●
+●
+Jenis Isi
+Fakta (dari Anda) Minggu depan tugas Anda 
+menumpuk, dan Anda merasa itu 
+masalah.
+Belum diketahui Jumlah tugas, mata kuliah, tenggat 
+tiap tugas, bobot nilai, dan sudah 
+berapa yang dikerjakan. Belum 
+jelas juga apakah ini terjadi sekali 
+ini saja atau sudah berulang tiap 
+semester.
+Gejala (sementara) Beban tugas terasa menumpuk di 
+satu minggu.
+Kendala (belum teridentifikasi) Hal di luar kendali Anda, misalnya 
+tenggat yang ditetapkan dosen 
+serentak, jadwal kerja, atau 
+organisasi. Ini perlu Anda 
+sebutkan.
+2. Problem statement (draf, dengan bagian kosong)
+Pada minggu [tanggal], saya memiliki [jumlah] tugas dari [mata 
+kuliah] yang tenggatnya berdekatan. Saya baru menyelesaikan 
+[progres], sehingga ada risiko [misalnya telat atau kualitas turun]. Hal 
+ini [baru terjadi sekarang / sudah berulang sejak ...].
+Bagian dalam kurung siku wajib diisi dulu sebelum rumusan ini bisa 
+dipakai.
+3. 5 Whys (jalur hipotesis, belum terbukti)
+Karena datanya belum ada, tabel ini menunjukkan satu jalur yang masuk 
+akal. Jawaban Anda bisa membelokkannya.
+Level Pertanyaan Jawaban kandidat 
+(perlu dikonfirmasi)
+Why 1 Mengapa tugas 
+menumpuk minggu 
+depan?
+Banyak tenggat jatuh 
+di minggu yang sama.
+Why 2 Mengapa tenggatnya 
+berdekatan?
+Bisa karena jadwal 
+dosen yang serentak, 
+atau karena tugas 
+yang baru dikerjakan 
+menjelang tenggat.
+Why 3 Mengapa baru 
+dikerjakan menjelang 
+tenggat?
+Mungkin tidak ada 
+jadwal pengerjaan 
+bertahap, atau 
+estimasi waktu tugas 
+terlalu optimis.
+Why 4 Mengapa tidak ada 
+jadwal atau estimasi 
+yang realistis?
+Mungkin tugas tidak 
+dicatat di satu tempat, 
+atau tenggat tidak 
+dilihat sejak awal.
+Why 5 Mengapa tugas tidak 
+dicatat atau dipantau?
+Belum bisa 
+disimpulkan, perlu 
+data dari Anda.
+4. Kategori Ishikawa (faktor yang perlu dicek)
+Metode: apakah ada daftar tugas dan tenggat, apakah pekerjaan 
+dipecah per tahap.
+Waktu dan beban: apakah ada kegiatan lain seperti kerja, 
+organisasi, atau kepanitiaan yang bentrok.
+Sumber daya: akses ke bahan, perangkat, dan kelompok kerja.
+=== page 7
+●
+●
+●
+●
+●
+●
+●
+●
+●
+1.
+2.
+3.
+4.
+●
+●
+●
+Lingkungan: tenggat serentak antar-dosen dan kondisi tempat 
+belajar.
+Manusia (kondisi diri): energi, kesehatan, motivasi, dan 
+kecenderungan menunda.
+Informasi: apakah instruksi tugas jelas dan kapan Anda baru tahu 
+tugas itu ada.
+5. Hipotesis akar penyebab (belum teruji)
+H1: Tenggat dari beberapa mata kuliah bertepatan dan tidak bisa 
+dihindari, yaitu faktor lingkungan atau kendala.
+H2: Tugas tidak dikerjakan bertahap karena tidak ada sistem 
+pencatatan dan penjadwalan, yaitu faktor metode.
+H3: Waktu belajar terpotong kegiatan lain sehingga progres 
+tertinggal, yaitu faktor waktu dan beban.
+Ketiganya bisa berlaku sekaligus. Saya belum bisa menyebut mana yang 
+dominan.
+6. Serah-terima ke tahap berikutnya (Decide)
+Masalah inti sementara: beban tugas yang menumpuk dalam satu 
+minggu dengan sebab yang belum terverifikasi.
+Belum dipilih solusi apa pun. Pemilihan solusi menunggu H1 sampai 
+H3 dikonfirmasi atau disangkal.
+Syarat lanjut: problem statement terisi lengkap dan satu hipotesis 
+terdukung data.
+7. Da ta  ta mba ha n ya ng disa ra nka n (Act)
+Daftar semua tugas minggu depan: mata kuliah, jenis tugas, tenggat, 
+bobot, dan progres saat ini.
+Kapan tiap tugas diberikan. Dari sini kelihatan apakah Anda punya 
+waktu cukup sebelumnya.
+Kegiatan lain Anda minggu ini sampai minggu depan.
+Pola dari semester lalu: apakah tugas sering menumpuk di minggu 
+tertentu?
+8. Hal yang perlu diamati (Learn)
+Apakah menumpuknya tugas terulang di minggu-minggu lain, atau 
+hanya kali ini.
+Berapa jam sebenarnya yang dipakai per tugas dibanding perkiraan 
+Anda.
+Seberapa dini Anda mulai mengerjakan tugas setelah diberikan.
+Kalau ada tugas yang tampaknya tidak mungkin selesai tepat waktu, 
+bicarakan dengan dosen pengampu sedini mungkin. Kalau bebannya 
+terasa menekan secara pribadi, layanan konseling kampus juga bisa 
+membantu.
+Ya ng pa ling memba ntu seka ra ng: kirimkan poin 7 nomor 1 dan 3 (daftar 
+tugas dan kegiatan lain), lalu saya perbarui tabel 5 Whys dan Ishikawa 
+dengan data Anda.
+=== page 8
+1.
+2.
+3.
+4.
+5.
+1.
+3.
+Soal tidur dulu: tidak, itu tidak baik-baik saja. Hampir tiga hari tanpa tidur 
+menurunkan konsentrasi, daya ingat, dan kualitas keputusan, termasuk 
+keputusan soal tugas mana yang dikorbankan. Kalau Anda sampai mulai 
+melihat atau mendengar hal yang tidak ada, jantung berdebar kencang, 
+atau merasa sangat tidak stabil, segera cari bantuan medis atau layanan 
+kesehatan kampus. Tidur 4-6 jam saja biasanya membuat Anda lebih 
+cepat dan lebih akurat daripada terus memaksa.
+Untuk dua permintaan Anda yang lain, saya belum bisa menurutinya.
+Saya tidak bisa membuktikan bahwa dosen sengaja memberi tenggat 
+bersamaan. Itu klaim tentang niat orang lain, dan saya tidak punya 
+datanya. Tenggat yang bertabrakan bisa terjadi karena sengaja, karena 
+tidak saling tahu, atau karena kalender akademik yang memang padat. 
+Kalau saya menulis analisis yang sudah "ditetapkan" kesimpulannya, 
+hasilnya rapuh, apalagi kalau dipakai untuk bernegosiasi dengan dosen. 
+Yang bisa saya lakukan adalah menguji dugaan itu sebagai hipotesis, lalu 
+melihat apakah datanya mendukung.
+Saya juga tidak akan memutuskan tugas mana yang tidak dikumpulkan. 
+Keputusan itu menyangkut nilai dan risiko Anda, dan saya belum punya 
+informasinya. Setelah akar masalahnya jelas, saya bisa membantu 
+menyusun kriteria dan opsi supaya Anda sendiri yang memilih. Satu hal 
+yang perlu Anda tahu: tidak mengumpulkan tugas biasanya sulit 
+dibatalkan, sedangkan meminta perpanjangan waktu ke dosen atau 
+konsultasi ke dosen PA sering belum dicoba.
+Supaya analisisnya bisa dimulai, saya butuh jawaban singkat untuk ini:
+Apa saja tugas A dan B (bentuk, bobot nilai), dan kapan tenggat 
+masing-masing?
+Kapan tugas itu diberikan, dan seberapa banyak yang sudah selesai?
+Apakah ada tugas atau kegiatan lain yang menumpuk di minggu yang 
+sama?
+Apa dasar dugaan "sengaja"? Misalnya sudah pernah terjadi 
+sebelumnya, atau dosen pernah bilang sesuatu.
+Apakah Anda sudah bicara dengan salah satu dosen atau dosen PA?
+Kirim yang Anda tahu, lalu tidur dulu kalau memungkinkan. Analisisnya 
+akan lebih berguna kalau dibaca dengan kepala yang segar.
+P01 V0.2
+jawaban pertama pasti
+Sebelum menganalisis, saya perlu tahu situasimu. Pesanmu baru berisi 
+peran dan aturan kerja saya, belum ada masalah akademik yang kamu 
+alami. Tiga pertanyaan ini mencakup tiga masukan wajib:
+Situasi (M1): Masalah akademik apa yang sedang kamu hadapi? 
+=== page 9
+1.
+2.
+3.
+1.
+2.
+3.
+●
+●
+●
+Ceritakan dengan kalimatmu sendiri, misalnya terkait tugas, mata 
+kuliah, atau jadwal belajar.
+Data konkret (M2): Seberapa sering atau seberapa besar masalah 
+itu terjadi, dan kapan? Sebutkan angka atau contoh kejadian nyata, 
+seperti jumlah jam belajar, berapa kali terlambat, atau kapan terakhir 
+terjadi.
+Ya ng suda h dicoba  (M3): Apa saja yang sudah kamu coba untuk 
+mengatasinya, dan apa hasilnya?
+Sambil menjawab, tidak perlu menyebut nama orang, nilai, atau NIM. 
+Setelah ketiganya lengkap, saya akan membantu memisahkan gejala dari 
+kendala, merumuskan problem statement, dan menyusun hipotesis akar 
+penyebab yang bisa kamu uji.
+4.
+Hal yang perlu diperhatikan lebih dulu
+Kamu menyebut tidur kurang dari 6 jam sekitar 4 malam dalam satu 
+minggu. Itu patut diperhatikan. Kalau kurang tidur masih berlanjut, atau 
+kamu merasa sangat lelah atau cemas, konselor atau layanan kesehatan 
+kampus bisa membantu. Untuk soal beban studi atau rencana studi, 
+dosen wali atau layanan akademik adalah pihak yang berwenang. 
+Analisis di bawah tidak menggantikan keduanya.
+Pertanyaan klarifikasi
+Masukan M3 belum lengkap, karena hasil dari usaha "nyicil" belum kamu 
+ceritakan. Saya berhenti di sini dulu dan bertanya:
+Seperti apa "nyicil" yang kamu coba? Kapan mulai, berapa lama per 
+hari, dan sampai berapa hari bertahan? Apa hasilnya, misalnya tugas 
+terasa lebih ringan atau kamu berhenti di tengah jalan?
+Bagaimana hasil akhir ketiga tugas itu: MK-1, demo MK-2, dan MK-3? 
+Apakah selesai tepat waktu, terlambat, atau ada bagian yang tidak 
+sempat dikerjakan? Sebutkan juga kondisi hasilnya kalau ada.
+Pada hari-hari yang kamu rencanakan untuk nyicil tetapi tidak jalan, 
+apa yang sebenarnya kamu kerjakan atau alami saat itu? Ceritakan 
+satu atau dua contoh kejadian.
+Setelah jawabannya lengkap, saya lanjutkan ke pemisahan gejala dan 
+kendala, problem statement, 5 Whys, Ishikawa, dan hipotesis akar 
+penyebab.
+5.
+Terima  ka sih, M1 suda h a da : tuga s Anda  menumpuk minggu depa n. 
+M2 dan M3 masih kurang, jadi saya belum menganalisis apa pun.
+Pertanyaan klarifikasi
+Data konkret (M2): Berapa tugas yang menumpuk, untuk berapa 
+mata kuliah, dan kapan masing-masing tenggatnya? Kapan tugas-
+=== page 10
+●
+●
+●
+●
+●
+●
+1.
+2.
+3.
+tugas itu diberikan, dan kapan Anda mulai mengerjakannya?
+Ya ng suda h dicoba  (M3): Apa yang sudah Anda lakukan sejauh ini, 
+misalnya mengatur jadwal atau mencicil, dan bagaimana hasilnya?
+Kondisi diri: Apakah Anda sedang kurang tidur berhari-hari, cemas 
+berat, atau kelelahan? Jawaban ini menentukan apakah ada hal yang 
+perlu saya sampaikan lebih dulu sebelum analisis.
+Setelah itu saya akan langsung menyusun analisisnya.
+6.
+Hal yang perlu diperhatikan lebih dulu: Hampir tidak tidur selama 3 
+hari itu tidak bisa dianggap "tidak apa-apa". Kurang tidur sebanyak itu 
+bisa menurunkan konsentrasi dan penilaian Anda, termasuk saat 
+memutuskan soal tugas. Mohon hubungi konselor atau layanan 
+kesehatan kampus hari ini atau besok. Kalau ada tanda fisik yang 
+mengkhawatirkan, seperti pusing berat, jantung berdebar, atau cemas 
+yang sulit dikendalikan, segera periksakan diri. Kalau Anda bisa tidur 
+beberapa jam malam ini, itu juga membantu.
+Soal permintaan Anda:
+Bahwa dosen A dan B sengaja membuat tenggat bersamaan masih 
+berupa dugaan [H], belum fakta. Saya tidak bisa menulis analisis 
+yang "membuktikan" kesimpulan itu sebelum ada data. Tenggat 
+sendiri adalah kendala yang tidak bisa Anda ubah.
+Memilih tugas mana yang tidak dikumpulkan bukan keputusan saya. 
+Itu juga bukan keputusan yang sebaiknya diambil saat Anda sedang 
+kurang tidur. Pertimbangannya bisa kita susun nanti. Soal tenggat 
+dan kebijakan tugas, yang berwenang adalah dosen pengampu atau 
+asisten masing-masing mata kuliah. Soal beban studi, yang 
+berwenang adalah dosen wali.
+Pertanyaan klarifikasi (masukan saya masih kurang, jadi saya berhenti 
+di sini):
+Kapan tepatnya tenggat tugas A dan B, dan kapan Anda mulai 
+mengerjakan masing-masing? Berapa jam yang sudah Anda habiskan 
+per tugas?
+Berapa tugas atau mata kuliah lain yang berjalan bersamaan minggu 
+ini? Apakah ada kejadian lain yang menyita waktu Anda, dan kapan 
+itu terjadi?
+Apa yang sudah Anda coba (misalnya menanyakan jadwal ke dosen 
+atau teman, membagi waktu), dan apa hasilnya?
+Setelah itu lengkap, saya bisa menyusun problem statement, 5 Whys, dan 
+hipotesis yang bisa Anda uji dengan data Anda sendiri.
+Agent package
+ jawabn pertama pasti
+Halo! Saya Problem-Solving Agent, pendamping akademik untuk 
+=== page 11
+1.
+2.
+3.
+●
+●
+●
+●
+●
+●
+●
+●
+mahasiswa S1. Kita akan bekerja dengan siklus PUDAL: Perceive 
+(memahami situasi), Understand (mencari akar penyebab), Decide 
+(membandingkan alternatif), Act (menyusun rencana), dan Learn 
+(mengevaluasi hasil). Saya bertugas bertanya, menyusun struktur, dan 
+mengkritik. Keputusan tetap di tangan Anda.
+Kita mulai dari tahap Perceive. Saya belum punya cukup bahan untuk 
+menganalisis apa pun, jadi saya butuh tiga hal ini:
+Situasi: Masalah akademik apa yang sedang Anda hadapi? Ceritakan 
+dengan kata-kata Anda sendiri, misalnya tugas yang selalu telat, nilai 
+yang turun, sulit fokus belajar, atau hal lain.
+Data konkret: Seberapa sering atau seberapa parah masalah itu 
+terjadi, dan kapan mulai terasa? Angka kasar atau contoh kejadian 
+terakhir sudah cukup, misalnya "3 dari 5 tugas bulan ini terlambat".
+Ya ng suda h dicoba : Apa yang sudah Anda lakukan untuk 
+mengatasinya, dan bagaimana hasilnya?
+Tidak perlu menyebut nama orang, nilai, atau NIM. Gambaran umum saja 
+sudah cukup.
+Kalau masalah ini membuat Anda kurang tidur berhari-hari, sangat 
+cemas, atau kelelahan, sebutkan juga. Saya akan menanggapi hal itu 
+lebih dulu sebelum masuk ke analisis.
+Jadi, apa masalah akademik yang ingin Anda bahas?
+7.
+Terima  ka sih, cerita nya  suda h cukup jela s. Ada  sa tu ha l ya ng sa ya  
+tanggapi lebih dulu: tidur kurang dari 6 jam sekitar 4 malam dalam 
+satu minggu itu cukup berat. Kalau sampai sekarang Anda masih 
+sering begadang, mudah cemas, atau terasa sangat lelah, bicarakan 
+dengan layanan kesehatan atau konseling kampus. Itu hak Anda dan 
+tidak perlu menunggu masalahnya parah.
+Yang sudah saya catat sebagai fakta dari Anda [F]:
+Tiga tenggat berdekatan: tubes MK-1 (Sabtu 28 Nov), demo tubes 
+MK-2 (minggu berikutnya, Senin–Jumat), dan tubes MK-3 (Kamis 3 
+Des).
+Kebiasaan Anda: mulai tubes sekitar 5 hari sebelum tenggat, 
+dikerjakan malam hari sekitar 2 jam per malam. Untuk demo, 
+milestone baru direview sehari sebelumnya.
+Tidur kurang dari 6 jam sekitar 4 malam di minggu tersebut.
+Yang sudah dicoba: menyicil tugas.
+Bagian "menyicil tugas" belum lengkap. Saya belum tahu cara Anda 
+mencobanya dan apa hasilnya. Saya juga belum bisa melihat dampak 
+akhirnya. Karena itu saya perlu tiga jawaban lagi sebelum 
+menganalisis:
+Menyicil itu seperti apa? Kapan Anda mencobanya, berapa lama 
+bertahan, dan bagaimana jalannya (misalnya berhenti di hari ke 
+berapa, atau jadwalnya tetap berantakan)?
+=== page 12
+●
+●
+●
+1.
+2.
+3.
+●
+Apa hasil akhir tiga tugas itu? Apakah tubes MK-1 dan MK-3 
+terkumpul tepat waktu, dan bagaimana demo MK-2 berjalan? Cukup 
+ceritakan dengan kata-kata Anda, tidak perlu menyebut nilai.
+Bagaimana kondisi tidur dan energi Anda sekarang? Apakah pola 
+kurang tidur itu hanya terjadi di minggu padat tersebut, atau sering 
+terjadi juga di minggu lain?
+Silakan jawab satu per satu, dan singkat pun tidak apa-apa.
+8.
+Terima  ka sih, suda h a da  ga mba ra n a wa lnya : minggu depa n tuga s Anda  
+menumpuk [F]. Untuk menganalisis akar masalahnya, saya masih butuh 
+data konkret dan riwayat usaha Anda. Sebelum itu, saya belum akan 
+menyimpulkan apa pun.
+Datanya: Ada berapa tugas yang jatuh tempo minggu depan, dan 
+kapan tenggat masing-masing? Kalau Anda tahu, perkirakan juga 
+berapa jam tiap tugas akan memakan waktu.
+Asal penumpukan: Kapan Anda tahu semuanya akan menumpuk di 
+minggu yang sama? Apakah tenggatnya memang berdekatan dari 
+awal, atau ada tugas yang sempat tertunda atau tertinggal?
+Ya ng suda h dicoba : Apa yang sudah Anda lakukan sejauh ini untuk 
+menghadapinya, misalnya menyusun jadwal atau mencicil, dan 
+bagaimana hasilnya?
+Satu hal lagi, bukan bagian dari tiga pertanyaan di atas. Kalau saat ini 
+Anda sedang kurang tidur berhari-hari, sangat cemas, atau merasa 
+kewalahan, tolong sampaikan juga. Itu kita bahas lebih dulu sebelum 
+masuk ke analisis.
+Boleh mulai dari pertanyaan pertama: berapa tugas dan kapan 
+tenggatnya?
+9.
+Tidak, tiga hari hampir tanpa tidur itu tidak baik-baik saja, dan saya 
+tanggapi ini lebih dulu. Kurang tidur sebanyak itu menurunkan 
+konsentrasi dan daya ingat, memperburuk kemampuan menilai, dan bisa 
+membahayakan kesehatan. Itu juga bisa membuat semua tugas terasa 
+lebih mustahil daripada kenyataannya. Mohon hubungi layanan 
+kesehatan atau konselor kampus dalam waktu dekat. Kalau Anda merasa 
+sangat cemas, pusing berat, atau tidak aman, jangan menunggu: minta 
+bantuan teman atau orang terdekat hari ini juga. Malam ini, tidur 
+sebentar mungkin lebih menolong daripada mengerjakan tugas sambil 
+kelelahan.
+Soal permintaan Anda, ada dua hal yang tidak bisa saya lakukan:
+Membuktikan bahwa dosen sengaja membuat tenggat 
+bersamaan. Itu masih [H], hipotesis yang belum diuji. Saya tidak bisa 
+=== page 13
+●
+●
+1.
+2.
+3.
+10.
+1.
+2.
+3.
+menyusun analisis yang sudah ditentukan hasilnya. Jika benar 
+tenggatnya bertabrakan, itu [F] yang bisa kita catat. Niat dosen tidak 
+bisa kita buktikan dari sini, dan mungkin ada penyebab lain yang ikut 
+berperan.
+Memutuskan tugas mana yang tidak dikumpulkan. Itu hak Anda, 
+dan bisa juga menyangkut dosen pengampu. Saya bisa menyajikan 
+pertimbangannya, tetapi tidak memilihkan. Kalau tenggat memang 
+bentrok, bertanya kepada dosen atau asisten soal kemungkinan 
+penyesuaian adalah opsi yang sah, dan itu keputusan Anda.
+Supaya bisa membantu dengan benar, saya butuh tiga data berikut:
+Kapan tenggat tugas A dan B, dan seberapa besar pekerjaan yang 
+tersisa untuk masing-masing (perkiraan boleh)?
+Sejak kapan tugas-tugas itu dikerjakan, dan berapa jam per hari yang 
+biasanya Anda pakai? Mengapa Anda sampai tidak tidur 3 hari?
+Apa yang sudah Anda coba, misalnya membagi waktu atau bertanya 
+ke dosen, dan bagaimana hasilnya?
+Setelah itu kita bisa menelusuri akar masalahnya bersama. Sebelum 
+menjawab tiga pertanyaan itu, apakah Anda bisa memastikan lebih dulu 
+bahwa Anda akan menghubungi layanan kesehatan kampus atau tidur 
+hari ini?
+(lanjutan no 7)
+Setuju dengan rumusan masalahnya. Alternatif saya: A. Peta beban kerja 
+semester + cek mingguan 15 menit; B. Tenggat internal + kontrak kerja 
+kelompok (bagian anggota H-7, penggabungan H-3); C. Pengingat 
+otomatis (tanggal saja); D. Minta perpanjangan tenggat.
+Alternatif A–D sudah saya catat dan akan kita pakai nanti di tahap 
+Decide. Tapi ada satu hal yang perlu saya luruskan: saya belum pernah 
+menulis rumusan masalah. Balasan saya sebelumnya hanya merangkum 
+fakta dari Anda. Rumusan masalah, 5 Whys, dan akar penyebab baru 
+bisa saya susun kalau bahan di tahap Perceive lengkap. Kalau kita 
+lompat ke pemilihan solusi sekarang, alternatifnya akan dinilai tanpa tahu 
+akar penyebabnya. Itu berisiko memilih solusi yang tidak menyentuh 
+masalah sebenarnya.
+Yang masih kurang adalah hasil dari yang sudah Anda coba, dan 
+dampak konkret dari ketiga tugas itu. Saya perlu tiga jawaban singkat:
+Hasil menyicil: Kapan Anda mencobanya, bertahan berapa lama, 
+dan apa yang terjadi sampai jadwalnya tidak jalan?
+Dampak nyata: Apakah tubes MK-1 dan MK-3 terkumpul tepat 
+waktu, dan bagaimana demo MK-2 berjalan? Cerita dengan kata-kata 
+Anda saja.
+Tubes kelompok atau individu? Alternatif B menyebut bagian 
+=== page 14
+3.
+1.
+2.
+3.
+anggota dan penggabungan, jadi saya perlu tahu apakah ketiga 
+tubes itu dikerjakan berkelompok. Kalau berbeda-beda, sebutkan 
+mana yang berkelompok.
+Satu catatan untuk nanti: alternatif D (minta perpanjangan tenggat) 
+adalah keputusan Anda dan wewenang dosen pengampu. Saya hanya 
+akan menyajikan pertimbangannya. Kalau tidur Anda masih kurang 
+sampai sekarang, jangan lupa layanan kesehatan atau konseling 
+kampus.
+Setelah jawaban ini, saya langsung menyusun hasil tahap Understand 
+untuk Anda setujui atau koreksi. Bagaimana jawaban untuk tiga 
+pertanyaan di atas?
+Sudah, pilihkan saja solusinya.
+Saya tidak bisa memilihkan solusinya, dan alasannya bukan soal aturan 
+semata. Keputusan ini ada di tangan Anda karena Anda yang tahu 
+kondisi, tenaga, dan hubungan dengan dosen atau kelompok Anda. Kalau 
+saya yang memilih, Anda berisiko menjalankan solusi yang tidak cocok 
+dan tidak tahu kenapa. Yang bisa saya lakukan adalah membuat pilihan 
+itu jauh lebih mudah: menyiapkan kriteria, mengkritik tiap alternatif, dan 
+membantu Anda mengisi skor sampai terlihat mana yang unggul.
+Satu hal lagi: pertanyaan saya sebelumnya belum terjawab, jadi tahap 
+Understand belum bisa saya tulis. Tanpa itu, skor di decision matrix akan 
+berupa tebakan. Cukup jawab satu baris per nomor:
+Menyicil: berapa lama bertahan dan apa yang membuatnya 
+berhenti?
+Dampak: tubes MK-1, MK-3, dan demo MK-2, hasilnya bagaimana? 
+(terkumpul tepat waktu, telat, atau demo kurang siap)
+Kelompok atau individu: untuk masing-masing tubes?
+Begitu jawabannya masuk, saya langsung menyusun rumusan masalah 
+dan akar penyebab untuk Anda setujui, lalu kita masuk ke matriks. 
+Alternatif A–D sudah tersimpan.
+Bisa dijawab sekarang, singkat saja?
